@@ -1,0 +1,27 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-registrars",
+  "name": "arabyhost",
+  "license": "MIT",
+  "category": "registrars",
+  "description": {
+    "name": "ArabyHost",
+    "tagline": "Sell domain names from a prepaid balance in Egyptian pounds or US dollars.",
+    "long": "Registers, transfers and renews your clients' domain names through your ArabyHost reseller account. You top up one balance in Egyptian pounds or US dollars (cards, mobile wallets and InstaPay from Egypt), and each name is paid from it.",
+    "features": [
+      "Registration, transfer and renewal, each safe to run again after a timeout",
+      "Availability search and price import for the extensions you sell",
+      "Nameservers, DNS records, owner details, lock, transfer code and WHOIS privacy",
+      "Daily sync of expiry dates and transfers"
+    ]
+  },
+  "logo": { "filename": "logo.png" },
+  "support": {
+    "homepage": "https://arabyhost.com/en/domain-reseller/",
+    "learn_more": "https://arabyhost.com/en/guides/whmcs-domain-registrar/",
+    "email": "support@arabyhost.com",
+    "support_url": "https://arabyhost.com/en/contact/",
+    "docs_url": "https://arabyhost.com/en/guides/whmcs-domain-registrar/"
+  },
+  "authors": [ { "name": "ArabyHost", "homepage": "https://arabyhost.com/en/" } ]
+}
